@@ -1,3 +1,5 @@
+#include <limits.h>
+#include <stdio.h>
 int	main(void)
 {
 	void *p;
@@ -5,18 +7,6 @@ int	main(void)
 	p = NULL;
 	int f;
 	int n;
-	/*
-	test_origin("%X", 45, 1);
-	test_origin("%X", -458, 2);
-	test_origin("%X", 2147483647, 3);
-	test_origin("%X", -2147483648, 4);
-	test_origin("%X", -2147483649, 5);
-	test_origin("%X", -2147483649, 6);
-	test_origin("%X", 2147483649556565656, 7);
-	test_origin("%X", -45788, 8);
-	test_origin("%X", 0, 9);
-	*/
-
 	n = ft_printf("%s%d%s\n", "gogogog ", 45, " je");
 	f = printf("%s%d%s\n", "gogogog ", 45, " je");
 	printf("%d\n", f);
@@ -31,7 +21,7 @@ int	main(void)
 	ft_printf("Neg: %d\n", -42);
 	printf("Neg: %d\n", -42);
 	ft_printf("INT_MAX: %d\n", 2147483647);
-	printf("INT_MAX: %d\n", 2147483647);
+	
 	ft_printf("INT_MIN: %d\n", -2147483648);
 	printf("INT_MIN: %d\n", -2147483648);
 	ft_printf("Unsigned: %u\n", 3000000000u);
@@ -42,7 +32,7 @@ int	main(void)
 	printf("Hex X: %X\n", 0xABCDEF);
 	int a = 10;
 	ft_printf("Pointer: %p\n", a);
-	printf("Pointer: %p\n", a);
+	//printf("Pointer: %p\n", a);
 	ft_printf("Pointer: %p\n", p);
 	printf("Pointer: %p\n", p);
 	ft_printf("Percent: %%\n");
@@ -62,8 +52,9 @@ int	main(void)
 	ft_printf("Test: %%s");
 	printf("Test: %%s");
 	ft_printf("Bad format: %");
-	printf("Bad format: %");
+
 	printf("%c", '\n');
 	ft_printf("%s\n", "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...");
 	printf("%s\n", "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...");
 }
+
